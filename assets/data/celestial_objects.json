@@ -1,0 +1,106 @@
+[
+  {
+    "name": "Sun",
+    "type": "star",
+    "description": "The Sun is the star at the center of our solar system. Mass: 1.989e30 kg.",
+    "baseRaDeg": 0.0,
+    "baseDecDeg": 0.0,
+    "raSpeedDegPerHour": 0.0
+  },
+  {
+    "name": "Moon",
+    "type": "moon",
+    "description": "The Moon is Earth's natural satellite. Average distance: 384,400 km.",
+    "baseRaDeg": 134.7,
+    "baseDecDeg": 13.8,
+    "raSpeedDegPerHour": 0.55
+  },
+  {
+    "name": "Mercury",
+    "type": "planet",
+    "description": "Mercury is the smallest planet and closest to the Sun.",
+    "baseRaDeg": 170.0,
+    "baseDecDeg": 5.0,
+    "raSpeedDegPerHour": 0.02
+  },
+  {
+    "name": "Venus",
+    "type": "planet",
+    "description": "Venus has a dense atmosphere and is often the brightest planet in the sky.",
+    "baseRaDeg": 45.0,
+    "baseDecDeg": 10.0,
+    "raSpeedDegPerHour": 0.015
+  },
+  {
+    "name": "Earth",
+    "type": "planet",
+    "description": "Earth is our home planet and the third planet from the Sun.",
+    "baseRaDeg": 0.0,
+    "baseDecDeg": 0.0,
+    "raSpeedDegPerHour": 0.0
+  },
+  {
+    "name": "Mars",
+    "type": "planet",
+    "description": "Mars is the red planet. It has the largest volcano in the solar system.",
+    "baseRaDeg": 120.0,
+    "baseDecDeg": 8.0,
+    "raSpeedDegPerHour": 0.01
+  },
+  {
+    "name": "Jupiter",
+    "type": "planet",
+    "description": "Jupiter is the largest planet. It is a gas giant with many moons.",
+    "baseRaDeg": 260.0,
+    "baseDecDeg": -12.0,
+    "raSpeedDegPerHour": 0.004
+  },
+  {
+    "name": "Saturn",
+    "type": "planet",
+    "description": "Saturn is known for its prominent ring system.",
+    "baseRaDeg": 300.0,
+    "baseDecDeg": -16.0,
+    "raSpeedDegPerHour": 0.003
+  },
+  {
+    "name": "Uranus",
+    "type": "planet",
+    "description": "Uranus rotates on its side and is an ice giant.",
+    "baseRaDeg": 15.0,
+    "baseDecDeg": 6.0,
+    "raSpeedDegPerHour": 0.001
+  },
+  {
+    "name": "Neptune",
+    "type": "planet",
+    "description": "Neptune is a distant ice giant with strong winds.",
+    "baseRaDeg": 330.0,
+    "baseDecDeg": -8.0,
+    "raSpeedDegPerHour": 0.001
+  },
+  {
+    "name": "Orion",
+    "type": "constellation",
+    "description": "Orion is a prominent constellation known for the three stars of Orion's Belt.",
+    "baseRaDeg": 83.8,
+    "baseDecDeg": -1.2,
+    "raSpeedDegPerHour": 0.0
+  },
+  {
+    "name": "Ursa Major",
+    "type": "constellation",
+    "description": "Ursa Major contains the Big Dipper asterism.",
+    "baseRaDeg": 165.0,
+    "baseDecDeg": 56.0,
+    "raSpeedDegPerHour": 0.0
+  },
+  {
+    "name": "Scorpius",
+    "type": "constellation",
+    "description": "Scorpius is a zodiac constellation and resembles a scorpion.",
+    "baseRaDeg": 247.0,
+    "baseDecDeg": -29.0,
+    "raSpeedDegPerHour": 0.0
+  }
+]
